@@ -1,0 +1,95 @@
+
+.custom-navbar {
+  background-color: #f5efe6; /* beige */
+}
+
+.custom-navbar .navbar-brand {
+  color: #6f4e37; /* brown */
+  font-weight: 600;
+}
+
+.custom-navbar .nav-link {
+  color: #6f4e37;
+  margin-left: 12px;
+}
+
+.custom-navbar .nav-link:hover {
+ text-decoration: underline;
+}
+
+.custom-navbar .nav-link.active { 
+ text-decoration: underline;
+}
+
+.custom-navbar .navbar-toggler {
+  border-color: #6f4e37;
+}
+
+.custom-navbar .navbar-toggler-icon {
+  filter: invert(30%);
+}
+
+.carousel-item img {
+  height: 60vh;
+  object-fit: cover;
+}
+
+/* Footer theme */
+.footer-section {
+  background-color: #f5efe6; /* beige */
+  color: #4a3b3b;           /* soft brown */
+}
+
+.footer-section h2,
+.footer-section h3 {
+  color: #6f4e37;
+}
+
+/* Map responsiveness */
+.map-responsive {
+  overflow: hidden;
+  padding-bottom: 56.25%;
+  position: relative;
+  height: 0;
+  border-radius: 10px;
+}
+
+.map-responsive iframe {
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  border: 0;
+}
+
+/* Footer bottom */
+.footer-bottom {
+  background-color: #e8dccf;
+  font-size: 14px;
+}
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.popup-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+.d-none {
+  display: none;
+}
